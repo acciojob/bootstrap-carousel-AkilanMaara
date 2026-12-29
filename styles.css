@@ -1,14 +1,35 @@
-.slide-box {
-  width: 100%;
-  height: 300px;
-  background-color: #666666;
-  color: #333333;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 36px;
+
+.carousel {
+    width: 100%;
 }
 
-.carousel-control {
-  background-image: none !important;
+.carousel-inner .item {
+    height: 280px;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.first-slide {
+    background-color: lightblue;
+}
+
+.second-slide {
+    background-color: lightgray;
+}
+
+.third-slide {
+    background-color: lightgreen;
+}
+
+.fourth-slide {
+    background-color: lightpink;
+}
+
+.fifth-slide {
+    background-color: lightyellow;
+}
+
+.carousel-inner h2 {
+    font-size: 36px;
+    color: #333;
 }
